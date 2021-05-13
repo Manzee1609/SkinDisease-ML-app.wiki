@@ -2,7 +2,7 @@
  <img src="https://github.com/Manzee1609/SkinDisease-ML-app/blob/main/images/skinshine1.png"/>
 
 # Glimpses of our project
-<img alt="Flutter" src="https://github.com/Manzee1609/SkinDisease-ML-app/blob/main/images/Screenshot%202020-10-16%20at%204.14.15%20PM.png" width = "250" height = "500" /><img alt="Flutter" src="https://github.com/Manzee1609/SkinDisease-ML-app/blob/main/images/Screenshot%202020-10-16%20at%205.10.27%20PM.png" width = "250" height = "500" /><img alt="Flutter" src="https://github.com/Manzee1609/SkinDisease-ML-app/blob/main/images/Screenshot%202020-10-16%20at%205.04.37%20PM.png" width = "250" height = "500" /><img alt="Flutter" src="https://github.com/Manzee1609/SkinDisease-ML-app/blob/main/images/Screenshot%202020-10-16%20at%205.04.43%20PM.png" width = "250" height = "500" />
+<img alt="Flutter" src="https://github.com/Manzee1609/SkinDisease-ML-app/blob/main/images/Screenshot%202020-10-16%20at%204.14.15%20PM.png" width = "250" height = "500" /><img alt="Flutter" src="https://github.com/Manzee1609/SkinDisease-ML-app/blob/main/images/Screenshot%202020-10-16%20at%205.10.27%20PM.png" width = "250" height = "500" /><img alt="Flutter" src="https://github.com/Manzee1609/SkinDisease-ML-app/blob/main/images/Screenshot%202020-10-16%20at%205.04.37%20PM.png" width = "250" height = "500" />
 
 
 # Features
