@@ -1,5 +1,5 @@
-#SkinShine
- <img src="https://github.com/Manzee1609/SkinDisease-ML-app/blob/main/images/Screenshot%202020-10-16%20at%205.04.37%20PM.png"/>
+#                                        SkinShine
+ <img src="https://github.com/Manzee1609/SkinDisease-ML-app/blob/main/images/skinshine1.png"/>
 
 # Problem Statement (Disease Prediction System)
 To deploy machine learning in medical science, then this machine learning startup on disease prediction from skin.
